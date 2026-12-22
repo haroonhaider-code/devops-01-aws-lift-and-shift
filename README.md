@@ -37,6 +37,12 @@ RDS MySQL (private)   S3 (static assets / uploads)
   are created in the console or with your IaC tool of choice (see
   project 06 for the Terraform version of this pattern).
 
+## Prerequisites
+
+- An AWS sandbox account with a billing alarm set
+- A domain you control (for Route 53 + ACM), or use the ALB DNS name for the lab
+- Basic VPC, EC2, and RDS familiarity
+
 ## Steps
 
 1. Create a VPC with public and private subnets in two AZs, an internet
@@ -50,12 +56,6 @@ RDS MySQL (private)   S3 (static assets / uploads)
 5. Move the database to RDS, point the app config at the RDS endpoint,
    and move uploads/static assets to S3.
 6. Cut over DNS in Route 53 to the ALB and watch health checks and logs.
-
-## Prerequisites
-
-- An AWS sandbox account with a billing alarm set
-- A domain you control (for Route 53 + ACM), or use the ALB DNS name for the lab
-- Basic VPC, EC2, and RDS familiarity
 
 ## What I learned
 
